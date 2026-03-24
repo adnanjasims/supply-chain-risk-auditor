@@ -1,0 +1,20 @@
+# langgraph / langchain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-ollama>=0.2.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+
+# vector store + pdfs
+chromadb>=0.5.0
+pypdf>=4.0.0
+
+# search
+duckduckgo-search>=6.0.0
+tavily-python>=0.5.0
+
+# config
+python-dotenv>=1.0.0
+pydantic>=2.0.0
